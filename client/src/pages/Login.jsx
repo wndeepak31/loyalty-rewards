@@ -104,8 +104,8 @@ const Login = () => {
                         transition={{ duration: 0.3 }}
                         className="space-y-6"
                     >
-                        <div className="p-4 bg-orange-50 border border-orange-200/80 rounded-2xl flex items-start gap-3">
-                            <div className="p-2 bg-[#f36c14] text-white rounded-xl shrink-0 mt-0.5 shadow-sm">
+                        <div className="p-4 bg-brand-50 border border-brand-200/80 rounded-2xl flex items-start gap-3">
+                            <div className="p-2 bg-brand text-white rounded-xl shrink-0 mt-0.5 shadow-sm">
                                 <ShieldCheck className="w-5 h-5" />
                             </div>
                             <div className="text-left">
@@ -142,7 +142,7 @@ const Login = () => {
                                     value={otpCode}
                                     onChange={(e) => setOtpCode(e.target.value.replace(/[^0-9]/g, ''))}
                                     placeholder="••••••"
-                                    className="w-full bg-slate-50 border-2 border-slate-200 focus:border-[#f36c14] focus:bg-white rounded-2xl py-3.5 text-center text-3xl font-black tracking-[10px] font-mono text-slate-900 outline-none transition-all shadow-inner"
+                                    className="w-full bg-slate-50 border-2 border-slate-200 focus:border-brand focus:bg-white rounded-2xl py-3.5 text-center text-3xl font-black tracking-[10px] font-mono text-slate-900 outline-none transition-all shadow-inner"
                                     autoFocus
                                 />
                                 <p className="text-[11px] text-slate-500 text-center mt-2 font-medium">
@@ -154,7 +154,7 @@ const Login = () => {
                                 type="submit"
                                 disabled={verifying || otpCode.length < 6}
                                 isLoading={verifying}
-                                className="w-full bg-[#f36c14] hover:bg-[#ea580c] text-white py-3 px-6 rounded-xl font-bold flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition-all"
+                                className="w-full bg-brand hover:bg-brand-700 text-white py-3 px-6 rounded-xl font-bold flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition-all"
                             >
                                 Confirm & Sign In
                                 <ArrowRight className="w-4 h-4 ml-1" />
@@ -166,7 +166,7 @@ const Login = () => {
                                 type="button"
                                 onClick={handleResendCode}
                                 disabled={resending}
-                                className="text-[#ea580c] hover:underline font-bold disabled:opacity-50 flex items-center gap-1.5 cursor-pointer"
+                                className="text-brand-700 hover:underline font-bold disabled:opacity-50 flex items-center gap-1.5 cursor-pointer"
                             >
                                 <RefreshCw className={`w-3.5 h-3.5 ${resending ? 'animate-spin' : ''}`} />
                                 {resending ? 'Sending...' : 'Resend Code'}
@@ -219,7 +219,7 @@ const Login = () => {
                                     <div className="grid gap-2">
                                         <div className="flex items-center justify-between">
                                             <Label htmlFor="password">Password</Label>
-                                            <Link to="/forgot-password" className="text-xs text-[#f36c14] hover:underline font-semibold">
+                                            <Link to="/forgot-password" className="text-xs text-brand hover:underline font-semibold">
                                                 Forgot password?
                                             </Link>
                                         </div>
@@ -246,7 +246,7 @@ const Login = () => {
 
                                     <Button
                                         type="submit"
-                                        className="w-full bg-[#f36c14] hover:bg-[#ea580c] text-white py-3 rounded-xl font-bold shadow-md hover:shadow-lg transition-all"
+                                        className="w-full bg-brand hover:bg-brand-700 text-white py-3 rounded-xl font-bold shadow-md hover:shadow-lg transition-all"
                                         disabled={isLoading}
                                         isLoading={isLoading}
                                     >
@@ -258,7 +258,7 @@ const Login = () => {
                             <CardFooter className="flex flex-col gap-2 px-0 pt-3">
                                 <div className="text-sm text-center text-muted-foreground">
                                     Don't have an account?{' '}
-                                    <Link to="/signup" className="text-[#f36c14] hover:underline font-semibold">
+                                    <Link to="/signup" className="text-brand hover:underline font-semibold">
                                         Sign up
                                     </Link>
                                 </div>

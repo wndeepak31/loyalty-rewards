@@ -81,7 +81,7 @@ const LandingPage = () => {
             <main className="flex-grow">
                 {/* Hero Section */}
                 <section className="relative pt-32 pb-24 lg:pt-48 lg:pb-40 overflow-hidden bg-slate-50/50">
-                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(243,108,20,0.08),transparent)] pointer-events-none" />
+                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(58,97,124,0.1),transparent)] pointer-events-none" />
                     <div className="container mx-auto px-6 text-center relative z-10">
                         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-50 text-brand-700 text-[13px] font-bold mb-8 border border-brand-200/70 shadow-sm">
                             <Star className="h-3.5 w-3.5 fill-brand-500 text-brand-500" />
@@ -187,8 +187,8 @@ const LandingPage = () => {
                                             <div className="text-xs font-black text-brand-600 uppercase tracking-widest mb-2">Base Earn Rate</div>
                                             <div className="text-4xl font-extrabold text-slate-900">{Math.round(displayConfig.earnRatePercentage * 100)}% <span className="text-sm text-slate-400">Back in points</span></div>
                                         </div>
-                                        <div className="bg-amber-50 rounded-2xl p-6 border border-amber-100">
-                                            <div className="text-xs font-black text-amber-700 uppercase tracking-widest mb-2">Redemption Cap</div>
+                                        <div className="bg-brand-100/60 rounded-2xl p-6 border border-brand-200/70">
+                                            <div className="text-xs font-black text-brand-700 uppercase tracking-widest mb-2">Redemption Cap</div>
                                             <div className="text-4xl font-extrabold text-slate-900">{Math.round(displayConfig.maxRedeemPercentage * 100)}% <span className="text-sm text-slate-400">Per transaction</span></div>
                                         </div>
                                         <div className="bg-slate-50 rounded-2xl p-6 border border-slate-100">
@@ -208,7 +208,7 @@ const LandingPage = () => {
                 <section className="py-32">
                     <div className="container mx-auto px-6">
                         <div className="bg-slate-900 rounded-[3rem] p-12 lg:p-24 text-center text-white relative overflow-hidden shadow-2xl">
-                            <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(243,108,20,0.18),transparent)] pointer-events-none" />
+                            <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(58,97,124,0.28),transparent)] pointer-events-none" />
                             <h2 className="text-4xl lg:text-6xl font-extrabold mb-8 relative z-10 leading-tight">Ready to reward <br /> true loyalty?</h2>
                             <p className="text-xl text-slate-400 max-w-2xl mx-auto mb-12 relative z-10">
                                 Join hundreds of fine jewellery patrons using Effission to build lasting relationships and earn pure gold.
