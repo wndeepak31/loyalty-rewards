@@ -6,7 +6,7 @@ const AuthLayout = ({ children, title, subtitle }) => {
     return (
         <div className="min-h-screen w-full flex flex-col lg:flex-row bg-white">
             {/* Left Column: Effission Brand Showcase with Jewelry Watermarks */}
-            <div className="relative w-full lg:w-[48%] xl:w-[45%] bg-gradient-to-br from-[#f26522] via-[#f36c14] to-[#ea580c] text-white p-8 md:p-12 lg:p-16 flex flex-col justify-between overflow-hidden shrink-0 min-h-[340px] lg:min-h-screen">
+            <div className="relative w-full lg:w-[48%] xl:w-[45%] bg-gradient-to-br from-[#436E8B] via-[#3A617C] to-[#2A495E] text-white p-8 md:p-12 lg:p-16 flex flex-col justify-between overflow-hidden shrink-0 min-h-[340px] lg:min-h-screen">
                 {/* Jewelry Vector Watermarks Overlay */}
                 <div className="absolute inset-0 pointer-events-none opacity-20 select-none overflow-hidden">
                     {/* Top Left Sun/Bangle Motif */}
@@ -107,7 +107,7 @@ const AuthLayout = ({ children, title, subtitle }) => {
             </div>
 
             {/* Right Column: Form with Logo */}
-            <div className="flex-1 flex flex-col justify-center items-center p-6 sm:p-10 lg:p-16 bg-[#FAFAF8]">
+            <div className="flex-1 flex flex-col justify-center items-center p-6 sm:p-10 lg:p-16 bg-[#F6F8FA]">
                 <div className="w-full max-w-md space-y-6">
                     {/* Brand Logo Header */}
                     <div className="flex justify-center mb-6">

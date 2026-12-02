@@ -11,7 +11,7 @@ const Button = React.forwardRef(
             outline: "border border-input bg-transparent hover:bg-accent hover:text-accent-foreground shadow-sm",
             ghost: "hover:bg-accent hover:text-accent-foreground",
             link: "text-primary underline-offset-4 hover:underline",
-            gradient: "bg-gradient-to-r from-blue-600 to-indigo-600 text-white hover:from-blue-700 hover:to-indigo-700 shadow-md hover:shadow-lg transition-all duration-300",
+            gradient: "bg-gradient-to-r from-brand-500 to-brand-700 text-white hover:from-brand-600 hover:to-brand-800 shadow-md hover:shadow-lg transition-all duration-300",
         };
 
         const sizes = {

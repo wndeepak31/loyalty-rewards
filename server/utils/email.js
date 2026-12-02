@@ -33,7 +33,7 @@ async function sendVerificationEmail(email, code, name) {
               <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 520px; background-color: #ffffff; border-radius: 20px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.03);">
                 <!-- Header -->
                 <tr>
-                  <td style="background: linear-gradient(135deg, #f26522, #f36c14, #ea580c); padding: 32px 24px; text-align: center;">
+                  <td style="background: linear-gradient(135deg, #436E8B, #3A617C, #2A495E); padding: 32px 24px; text-align: center;">
                     <h1 style="color: #ffffff; font-size: 24px; font-weight: 900; letter-spacing: 1px; margin: 0; text-transform: uppercase;">
                       EFFISSION
                     </h1>
@@ -55,11 +55,11 @@ async function sendVerificationEmail(email, code, name) {
                     </p>
 
                     <!-- OTP Code Box -->
-                    <div style="background-color: #fff7ed; border: 2px dashed #f36c14; border-radius: 16px; padding: 24px; text-align: center; margin: 28px 0;">
-                      <span style="font-size: 36px; font-weight: 900; letter-spacing: 12px; color: #ea580c; font-family: monospace; display: inline-block; margin-left: 12px;">
+                    <div style="background-color: #f2f6f9; border: 2px dashed #3A617C; border-radius: 16px; padding: 24px; text-align: center; margin: 28px 0;">
+                      <span style="font-size: 36px; font-weight: 900; letter-spacing: 12px; color: #2F4F66; font-family: monospace; display: inline-block; margin-left: 12px;">
                         ${code}
                       </span>
-                      <p style="margin: 10px 0 0 0; font-size: 11px; font-weight: 700; color: #9a3412; text-transform: uppercase; letter-spacing: 1px;">
+                      <p style="margin: 10px 0 0 0; font-size: 11px; font-weight: 700; color: #264154; text-transform: uppercase; letter-spacing: 1px;">
                         Valid for 15 minutes
                       </p>
                     </div>
@@ -139,7 +139,7 @@ async function sendPasswordResetEmail(email, resetUrl, name) {
               <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 520px; background-color: #ffffff; border-radius: 20px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.03);">
                 <!-- Header -->
                 <tr>
-                  <td style="background: linear-gradient(135deg, #f26522, #f36c14, #ea580c); padding: 32px 24px; text-align: center;">
+                  <td style="background: linear-gradient(135deg, #436E8B, #3A617C, #2A495E); padding: 32px 24px; text-align: center;">
                     <h1 style="color: #ffffff; font-size: 24px; font-weight: 900; letter-spacing: 1px; margin: 0; text-transform: uppercase;">
                       EFFISSION
                     </h1>
@@ -162,14 +162,14 @@ async function sendPasswordResetEmail(email, resetUrl, name) {
 
                     <!-- Reset Button -->
                     <div style="text-align: center; margin: 32px 0;">
-                      <a href="${resetUrl}" style="background-color: #f36c14; color: #ffffff; padding: 14px 32px; border-radius: 12px; font-size: 14px; font-weight: 800; text-decoration: none; display: inline-block; box-shadow: 0 4px 12px rgba(243,108,20,0.25);">
+                      <a href="${resetUrl}" style="background-color: #3A617C; color: #ffffff; padding: 14px 32px; border-radius: 12px; font-size: 14px; font-weight: 800; text-decoration: none; display: inline-block; box-shadow: 0 4px 12px rgba(58,97,124,0.25);">
                         Reset My Password
                       </a>
                     </div>
 
                     <p style="font-size: 12px; line-height: 1.5; color: #94a3b8; margin: 24px 0 0 0;">
                       Or copy and paste this URL into your browser:<br>
-                      <a href="${resetUrl}" style="color: #ea580c; word-break: break-all;">${resetUrl}</a>
+                      <a href="${resetUrl}" style="color: #3A617C; word-break: break-all;">${resetUrl}</a>
                     </p>
 
                     <p style="font-size: 12px; color: #94a3b8; margin: 20px 0 0 0;">

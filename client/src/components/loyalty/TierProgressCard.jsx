@@ -128,7 +128,7 @@ const TierProgressCard = () => {
                             initial={{ width: 0 }}
                             animate={{ width: `${progressPercentage}%` }}
                             transition={{ duration: 1.5, ease: [0.34, 1.56, 0.64, 1] }}
-                            className="shadow-lg flex flex-col text-center whitespace-nowrap text-white justify-center bg-gradient-to-r from-amber-500 via-brand-500 to-brand-600 relative overflow-hidden"
+                            className="shadow-lg flex flex-col text-center whitespace-nowrap text-white justify-center bg-gradient-to-r from-brand-400 via-brand-500 to-brand-600 relative overflow-hidden"
                         >
                             {/* Glossy Overlay */}
                             <div className="absolute inset-0 bg-gradient-to-b from-white/20 to-transparent"></div>

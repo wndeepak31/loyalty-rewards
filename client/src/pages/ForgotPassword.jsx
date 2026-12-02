@@ -51,9 +51,9 @@ const ForgotPassword = () => {
                         )}
 
                         {message ? (
-                            <div className="p-4 bg-orange-50 border border-orange-200/80 rounded-2xl space-y-3">
-                                <div className="flex items-center gap-3 text-[#ea580c]">
-                                    <div className="p-2 bg-[#f36c14] text-white rounded-xl shrink-0">
+                            <div className="p-4 bg-brand-50 border border-brand-200/80 rounded-2xl space-y-3">
+                                <div className="flex items-center gap-3 text-brand-700">
+                                    <div className="p-2 bg-brand text-white rounded-xl shrink-0">
                                         <Mail className="w-5 h-5" />
                                     </div>
                                     <span className="font-bold text-sm text-slate-900">Check Your Inbox</span>
@@ -82,7 +82,7 @@ const ForgotPassword = () => {
 
                                 <Button
                                     type="submit"
-                                    className="w-full bg-[#f36c14] hover:bg-[#ea580c] text-white py-3 rounded-xl font-bold shadow-md hover:shadow-lg transition-all"
+                                    className="w-full bg-brand hover:bg-brand-700 text-white py-3 rounded-xl font-bold shadow-md hover:shadow-lg transition-all"
                                     disabled={isLoading}
                                     isLoading={isLoading}
                                 >
@@ -96,7 +96,7 @@ const ForgotPassword = () => {
                     <CardFooter className="flex flex-col gap-2 px-0 pt-3">
                         <div className="text-sm text-center text-muted-foreground">
                             Remember your password?{' '}
-                            <Link to="/login" className="text-[#f36c14] hover:underline font-semibold">
+                            <Link to="/login" className="text-brand hover:underline font-semibold">
                                 Back to sign in
                             </Link>
                         </div>

@@ -130,7 +130,7 @@ const ResetPassword = () => {
 
                                 <Button
                                     type="submit"
-                                    className="w-full bg-[#f36c14] hover:bg-[#ea580c] text-white py-3 rounded-xl font-bold shadow-md hover:shadow-lg transition-all"
+                                    className="w-full bg-brand hover:bg-brand-700 text-white py-3 rounded-xl font-bold shadow-md hover:shadow-lg transition-all"
                                     disabled={isLoading}
                                     isLoading={isLoading}
                                 >
@@ -143,7 +143,7 @@ const ResetPassword = () => {
                     <CardFooter className="flex flex-col gap-2 px-0 pt-3">
                         <div className="text-sm text-center text-muted-foreground">
                             Remember your old password?{' '}
-                            <Link to="/login" className="text-[#f36c14] hover:underline font-semibold">
+                            <Link to="/login" className="text-brand hover:underline font-semibold">
                                 Sign in
                             </Link>
                         </div>
